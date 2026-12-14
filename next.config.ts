@@ -6,23 +6,29 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
-  // Canonical domain: https://rkcooltechservices.in
-  // www and the old acservicevizag.in domain both 301 to the canonical domain, path preserved.
+  // Canonical domain comes from NEXT_PUBLIC_SITE_URL (same value lib/site.ts uses).
+  // Until it is switched, the old domain stays canonical and nothing is redirected away from it.
+  // Once it is https://rkcooltechservices.in: www and the old acservicevizag.in domain 301 to it, path preserved.
   async redirects() {
-    return [
+    const OLD = "acservicevizag.in";
+    const host = new URL(process.env.NEXT_PUBLIC_SITE_URL || `https://${OLD}`).host;
+    const rules = [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "www.rkcooltechservices.in" }],
-        destination: "https://rkcooltechservices.in/:path*",
-        permanent: true,
-      },
-      {
-        source: "/:path*",
-        has: [{ type: "host", value: "(www\\.)?acservicevizag\\.in" }],
-        destination: "https://rkcooltechservices.in/:path*",
+        has: [{ type: "host" as const, value: `www.${host}` }],
+        destination: `https://${host}/:path*`,
         permanent: true,
       },
     ];
+    if (host !== OLD) {
+      rules.push({
+        source: "/:path*",
+        has: [{ type: "host" as const, value: "(www\\.)?acservicevizag\\.in" }],
+        destination: `https://${host}/:path*`,
+        permanent: true,
+      });
+    }
+    return rules;
   },
   async headers() {
     return [
