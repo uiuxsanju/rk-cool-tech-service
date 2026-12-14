@@ -4,7 +4,7 @@ export const GSC_VERIFICATION = process.env.NEXT_PUBLIC_GSC_VERIFICATION || "";
 export const BUSINESS = {
   name: "RK Cool Tech Service",
   legalName: "RK COOL TECH SERVICE",
-  owner: "Pro. Ramprasad",
+  owner: "K. Ramprasad",
   phoneDisplay: "+91 90006 26018",
   phoneShort: "90006 26018",
   tel: "+919000626018",
@@ -25,7 +25,7 @@ export const MAPS_HREF = "https://www.google.com/maps/search/?api=1&query=Gopala
 export const MAIL_HREF = "mailto:acservicevizag.in@gmail.com";
 export const TEL_HREF = `tel:${BUSINESS.tel}`;
 
-export const waHref = (message = "Hi RK Cool Tech Service, I would like to book a service in Vizag.") =>
+export const waHref = (message = "Hi RK Cool Tech Service, I would like to book a service in Vizag.\nService needed: \nMy area: ") =>
   `https://wa.me/${BUSINESS.wa}?text=${encodeURIComponent(message)}`;
 
 export const absoluteUrl = (path = "/") => `${SITE_URL}${path}`;

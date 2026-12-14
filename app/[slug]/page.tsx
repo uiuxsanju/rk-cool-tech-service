@@ -216,7 +216,7 @@ export default async function ServicePage({ params }: Props) {
 
       <ContactSection
         title={<>Need {s.short.toLowerCase()}<br /><em>in Vizag today?</em></>}
-        text="Call or WhatsApp Pro. Ramprasad to book a doorstep visit. We’ll explain the problem and the charges before any work begins."
+        text="Call or WhatsApp K. Ramprasad to book a doorstep visit. We’ll explain the problem and the charges before any work begins."
         message={s.waMessage}
         defaultService={s.short}
       />

@@ -142,7 +142,7 @@ export function AreaLanding({ a }: { a: AreaPage }) {
 
       <ContactSection
         title={<>Need AC service or an electrician<br /><em>in {a.name} today?</em></>}
-        text={`Call or WhatsApp Pro. Ramprasad to book a doorstep visit in ${a.name}. We’ll explain the problem and the charges before any work begins.`}
+        text={`Call or WhatsApp K. Ramprasad to book a doorstep visit in ${a.name}. We’ll explain the problem and the charges before any work begins.`}
         message={msg}
       />
     </>
