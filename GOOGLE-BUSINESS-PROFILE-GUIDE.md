@@ -1,58 +1,85 @@
-# Google Business Profile – Setup Guide for AC Service Vizag
+# Google Business Profile – Setup Guide for RK Cool Tech Service
 
-Use these details so Google sees the **same business information** on the website and on Google Maps.
+Google account used: `rkcooltechservices2026@gmail.com` (profile created 14 Dec 2026, status: **verification required**).
+Use these details so Google sees the **same business information** on the website, Google Maps and every directory.
 
 ## 1. Business details (keep exactly the same everywhere)
 | Field | Value |
 |---|---|
-| Business name | AC Service Vizag *(use the real name only – don't add keywords like "AC Repair Vizag", Google can suspend the listing for that)* |
+| Business name | RK Cool Tech Service *(real name only – don't add keywords like "AC Repair Vizag", Google can suspend the listing)* |
+| Owner | K. Ramprasad |
 | Phone | +91 90006 26018 |
-| Website | https://rkcooltechservices.in/ *(change it if the domain is different)* |
-| Business type | Service-area business (you visit customers). **Hide the street address** if customers don't come to a shop. |
-| Service areas | Visakhapatnam, plus the localities you actually cover (MVP Colony, Madhurawada, Gajuwaka, Seethammadhara, Dwaraka Nagar, PM Palem, Pendurthi …). Google allows up to 20. |
-| Hours | Add your **real** working hours. They aren't on the website; add them there too once confirmed. |
+| Website | `https://acservicevizag.in/` now. Change to `https://rkcooltechservices.in/` after the new domain is live (Vercel + `NEXT_PUBLIC_SITE_URL`). |
+| Business type | **Service-area business** – home-based, no shop, doorstep service. Customers do not visit. |
+| Address | **Hidden from the public.** Mailing address used only for verification: D.No 1-17, Kothapalem Main Road (near Kapu Ramalayam), Gopalapatnam, Visakhapatnam 530027, Andhra Pradesh. Do not show it on the website or in the profile. |
+| Hours | **Add real working hours** (not decided yet). Put the same hours on the website after confirming. |
 
-## 2. Categories
-- **Primary:** Air conditioning repair service
-- **Additional** (pick the closest ones in Google's list): Appliance repair service · Refrigerator repair service · Washer & dryer repair service · Water purification company / Water filter supplier · Electrician · Air conditioning contractor
+## 2. Verification (do this first – nothing else can be edited before it)
+Method offered by Google: **Submit a Business Video**. Record on the phone, signed in as `rkcooltechservices2026@gmail.com`, at `business.google.com` → Get verified.
 
-## 3. Business description (paste-ready, under 750 characters)
-> AC Service Vizag is a Visakhapatnam-based AC and home appliance service business led by Pro. Ramprasad. We provide AC repair, AC installation and uninstallation, AC gas filling and general service for split and window ACs, along with refrigerator repair, washing machine repair (front load and top load), RO water purifier service, geyser repair and home electrical work. We service all major brands including LG, Samsung, Whirlpool, Haier, Godrej, Voltas, Daikin and Bajaj. Our technicians visit homes, offices and shops across Vizag and surrounding areas. We inspect first and explain the problem and charges before starting any repair. Call or WhatsApp 9000626018 to book. One Call for All Electrical Repairs.
+One continuous take, no cuts, 30–60 seconds:
+1. Outside the house: gate and street, with Kothapalem Main Road / Kapu Ramalayam visible.
+2. Business proof: logo "RK Cool Tech Service" (print or phone) and visiting card if available.
+3. Equipment: toolkit, gauge, gas cylinder, vacuum pump, ladder, spare parts, service bike/vehicle.
+4. The owner on camera: "This is RK Cool Tech Service, Gopalapatnam, Visakhapatnam. We do home AC repair, gas filling and installation. These are our tools."
+5. End outside again.
 
-## 4. Services (add each one in the "Services" section)
+Don't edit, don't use a slideshow or a screen recording. If it is rejected, Google says why and the video can be sent again. Result usually comes in 1–5 working days.
+
+## 3. Categories
+- **Primary:** Air conditioning repair shop *(the nearest category Google offered; "Air conditioning repair service" was not in the list)*
+- **Additional** (add after verification, pick the closest in Google's list): Air conditioning contractor · Electrician · Appliance repair service · Refrigerator repair service · Washer & dryer repair service · Water purification company
+
+## 4. Service areas (max 20, add after verification)
+Already added: Gopalapatnam, NAD Junction, Pendurthi, Gajuwaka, Vepagunta.
+Add: Dwaraka Nagar, Maddilapalem, MVP Colony, Madhurawada, Seethammadhara, Siripuram, Akkayyapalem, Waltair, Allipuram, Asilmetta, Jagadamba Junction, Rushikonda, PM Palem, Kancharapalem, Marripalem.
+The client's own main target areas: NAD, Pendurthi, Vepagunta, RTC Complex (Dwaraka Nagar), Gajuwaka.
+
+## 5. Business description (paste-ready, about 600 characters)
+> RK Cool Tech Service provides doorstep AC service and repair in Visakhapatnam (Vizag). We handle split and window AC servicing, gas filling and leak repair, installation and uninstallation, AC cleaning and maintenance, plus home electrical repairs and refrigerator, washing machine, RO and geyser service. Our technician visits your home, checks the fault, explains the charges before starting, and completes the repair at your doorstep. We serve Gopalapatnam, NAD Junction, Pendurthi, Vepagunta, Gajuwaka and nearby areas of Vizag. Call or WhatsApp 90006 26018 to book a visit.
+
+## 6. Services (add each one in the "Services" section)
 Use the same names as the website pages and link each to its page:
 - AC Repair → /ac-repair-service-vizag/
-- AC Installation → /ac-installation-vizag/
-- AC Gas Filling, AC General Service → /ac-repair-service-vizag/
+- AC General Service → /ac-service-vizag/
+- AC Gas Filling → /ac-gas-filling-vizag/
+- AC Installation and Uninstallation → /ac-installation-vizag/
+- AC Cleaning → /ac-cleaning-service-vizag/
+- AC Maintenance → /ac-maintenance-vizag/
 - Refrigerator Repair → /refrigerator-repair-vizag/
 - Washing Machine Repair → /washing-machine-repair-vizag/
 - RO Water Purifier Service → /ro-service-vizag/
 - Geyser Repair → /geyser-repair-vizag/
 - Electrical Services → /electrical-services-vizag/
 
-Tip: to see Google traffic in analytics, use this as the website link in GBP:
-`https://rkcooltechservices.in/?utm_source=google&utm_medium=organic&utm_campaign=gbp`
+Add no prices unless the owner confirms them.
 
-## 5. Photos
-- Upload **real** photos: logo, cover image, the technician at work, before/after AC coil cleaning, installations done, the service vehicle.
-- Name the files clearly before uploading, e.g. `ac-repair-vizag-mvp-colony.jpg`.
-- Add new photos every week or two. Fresh activity helps your local ranking.
-- **Website photos:** replace the illustrations in `public/images/` with real job photos in the same size (800×600 WebP, hero 1200×900), using the same file names.
+## 7. Photos
+- Upload **real** photos: logo, cover image, the technician at work, AC coil cleaning, installations, the service vehicle, tools.
+- Name files clearly before uploading, e.g. `ac-repair-vizag-nad.jpg`.
+- Add new photos every week or two. Fresh activity helps local ranking.
 
-## 6. Reviews (genuine only)
-- After every completed job, send the customer your GBP review link on WhatsApp:
-  *"Thank you for choosing AC Service Vizag! If you're happy with the service, please share a quick review: <your review link>"*
-- Get your review link from GBP → "Ask for reviews".
-- Reply to every review, good or bad, politely and within a day or two.
-- **Never** buy reviews, write fake ones or offer discounts in exchange for reviews. Google removes them and can suspend the listing.
-- Don't add rating stars or review numbers to the website schema unless they come from a real, verifiable review system.
+## 8. Reviews (genuine only)
+After each completed job, send the customer the GBP review link on WhatsApp:
+> Thank you for choosing RK Cool Tech Service! If you are happy with the service, please share a quick review: <review link>
 
-## 7. After the website is live
-1. Google Search Console → add property → verify. Paste the code into `NEXT_PUBLIC_GSC_VERIFICATION` in Vercel → Settings → Environment Variables and redeploy, or upload Google's HTML file to the root folder.
-2. Submit `https://rkcooltechservices.in/sitemap.xml` in Search Console.
-3. Use URL Inspection → "Request indexing" for the homepage and all 7 service pages.
-4. Test structured data: https://search.google.com/test/rich-results
-5. Use the same name and phone on JustDial, Sulekha, Facebook and Instagram (NAP consistency).
-6. Post on GBP regularly: summer AC service offers, monsoon tips and so on.
+- Get the link from GBP → "Ask for reviews".
+- Reply to every review politely within a day or two.
+- Never buy or write fake reviews and never offer discounts for reviews.
+- Don't add rating stars to the website schema unless they come from a real, verifiable review system.
 
-Ranking takes time and depends on reviews, the GBP listing, competition and links. This website gives you the technical SEO foundation. It does **not** guarantee a ranking position.
+## 9. WhatsApp
+The website's WhatsApp buttons open `wa.me/919000626018` with this message pre-filled:
+> Hi RK Cool Tech Service, I would like to book a service in Vizag.
+> Service needed:
+> My area:
+
+## 10. After verification and domain switch
+1. Add hours, categories, 20 service areas, services, description and photos (sections 3–7).
+2. Domain switch: add `rkcooltechservices.in` in Vercel → Domains, set `NEXT_PUBLIC_SITE_URL=https://rkcooltechservices.in`, redeploy. The old domain then redirects to the new one automatically.
+3. Change the GBP website link to the new domain.
+4. Search Console: add the new domain, submit `sitemap.xml`, Request indexing for the home page and main service and area pages. Use "Change of address" on the old property.
+5. Use the same name and phone on JustDial, Sulekha, Facebook and Instagram.
+6. Post on GBP regularly: summer AC service reminders, monsoon tips and so on.
+
+Ranking takes time and depends on reviews, the GBP listing, competition and links. This website gives the technical SEO foundation. It does **not** guarantee a ranking position.
