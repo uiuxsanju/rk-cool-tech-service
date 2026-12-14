@@ -22,7 +22,6 @@ const NOTES: Record<string, string> = {
   Akkayyapalem: "Quick visits for AC, appliance and electrical repairs.",
   Kancharapalem: "AC repair, AC gas filling and home electrical work for houses and shops.",
   Marripalem: "AC service and repair, RO purifier service and electrical repairs.",
-  Gopalapatnam: "Homes near NAD and Simhachalam – AC service, installation and appliance repair.",
   Madhavadhara: "Hillside residential area – AC servicing, gas filling and electrical work.",
 };
 

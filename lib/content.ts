@@ -27,12 +27,23 @@ export const AREAS: string[] = [
   "Simhachalam",
   "Marripalem",
   "Arilova",
-  "Gopalapatnam",
   "Madhavadhara",
   "Malkapuram",
   "Kommadi",
   "Beach Road",
-  "Lawsons Bay Colony"
+  "Lawsons Bay Colony",
+  "Waltair",
+  "Jagadamba Junction",
+  "Allipuram",
+  "Asilmetta",
+  "Daba Gardens",
+  "Resapuvanipalem",
+  "Dondaparthy",
+  "Pedagantyada",
+  "Kurmannapalem",
+  "Duvvada",
+  "Prahladapuram",
+  "Venkojipalem"
 ];
 
 /** Brand logos shown in the scrolling brands strip (files in public/brands/logos/). */
