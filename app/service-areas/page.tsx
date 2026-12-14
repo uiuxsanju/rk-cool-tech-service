@@ -74,7 +74,7 @@ export default function ServiceAreasPage() {
             ))}
           </div>
           <p style={{ textAlign: "center", marginTop: 26 }}>
-            <a className="text-link" href={waHref("Hi AC Service Vizag, do you provide service in my area in Vizag?")} target="_blank" rel="noopener noreferrer">
+            <a className="text-link" href={waHref("Hi RK Cool Tech Service, do you provide service in my area in Vizag?")} target="_blank" rel="noopener noreferrer">
               Check if we cover your area <ArrowRight aria-hidden="true" />
             </a>{" "}
             · <a className="text-link" href={MAPS_HREF} target="_blank" rel="noopener noreferrer">RTC Complex on Google Maps</a>

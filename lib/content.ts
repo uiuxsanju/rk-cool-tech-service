@@ -225,7 +225,7 @@ const BASE: Service[] = [
     "title": "AC Repair in Vizag | Split & Window AC Repair by AC Technicians",
     "desc": "AC repair in Vizag – AC technician at your doorstep for split & window AC not cooling, water leakage, noise, error codes, PCB and compressor faults. Call 9000626018.",
     "h1": "AC Repair in Vizag – Split & Window AC Technicians at Your Doorstep",
-    "lead": "AC not cooling, leaking water or making noise? AC Service Vizag repairs and services split and window air conditioners at homes and offices across Visakhapatnam.",
+    "lead": "AC not cooling, leaking water or making noise? RK Cool Tech Service repairs and services split and window air conditioners at homes and offices across Visakhapatnam.",
     "alt": "Split AC with cool airflow – AC repair service in Vizag",
     "about": [
       "Visakhapatnam's coastal humidity and long summers make air conditioners work harder than in most cities. Salt-laden air settles on outdoor units, filters clog faster and cooling coils lose efficiency. The result is an AC that runs all day but never feels cold enough, or a bill that keeps rising.",
@@ -306,7 +306,7 @@ const BASE: Service[] = [
       }
     ],
     "image": "/images/services/ac-repair-visakhapatnam.webp",
-    "waMessage": "Hi AC Service Vizag, I need AC repair service in Vizag.",
+    "waMessage": "Hi RK Cool Tech Service, I need AC repair service in Vizag.",
     "cardTitle": "Air conditioning",
     "cardText": "Cool, comfortable rooms start with AC care you can count on.",
     "aboutHeading": "Reliable AC repair for Vizag's hot and humid climate"
@@ -328,10 +328,10 @@ const BASE: Service[] = [
     "desc": "AC installation in Vizag for split and window ACs. Neat copper piping, secure outdoor unit mounting, uninstallation and shifting. Call 9000626018.",
     "h1": "AC Installation in Vizag – Neat, Safe & Correctly Fitted",
     "lead": "Bought a new AC or moving house? We install, uninstall and shift split and window ACs across Visakhapatnam so they cool efficiently from day one.",
-    "alt": "AC Service Vizag technician installing and checking an air conditioner in a Vizag home",
+    "alt": "RK Cool Tech Service technician installing and checking an air conditioner in a Vizag home",
     "about": [
       "A poorly installed AC can lose cooling, leak water and fail early – even if the unit is brand new. Common installation mistakes include incorrect indoor unit levelling, long or kinked copper pipes, poor insulation, loose flare joints and outdoor units mounted where hot air cannot escape.",
-      "AC Service Vizag plans each installation around your room and building. We choose the right position for the indoor unit, mount the outdoor unit securely on a stand or bracket, route the piping neatly, check for gas leaks and test the cooling before we leave. In high-rise apartments along Beach Road, Rushikonda or Madhurawada we also take care to fix outdoor units safely for coastal wind."
+      "RK Cool Tech Service plans each installation around your room and building. We choose the right position for the indoor unit, mount the outdoor unit securely on a stand or bracket, route the piping neatly, check for gas leaks and test the cooling before we leave. In high-rise apartments along Beach Road, Rushikonda or Madhurawada we also take care to fix outdoor units safely for coastal wind."
     ],
     "offers": [
       {
@@ -408,7 +408,7 @@ const BASE: Service[] = [
       }
     ],
     "image": "/images/services/ac-installation-vizag.webp",
-    "waMessage": "Hi AC Service Vizag, I need AC installation in Vizag.",
+    "waMessage": "Hi RK Cool Tech Service, I need AC installation in Vizag.",
     "cardTitle": "AC installation",
     "cardText": "Neat, safe split and window AC fitting, uninstallation and shifting.",
     "aboutHeading": "Why correct AC installation matters"
@@ -511,7 +511,7 @@ const BASE: Service[] = [
       }
     ],
     "image": "/images/services/refrigerator-repair-vizag.webp",
-    "waMessage": "Hi AC Service Vizag, I need refrigerator repair in Vizag.",
+    "waMessage": "Hi RK Cool Tech Service, I need refrigerator repair in Vizag.",
     "cardTitle": "Refrigerators",
     "cardText": "Reliable fixes for cooling problems, compressors and more.",
     "aboutHeading": "Fast fridge repair to protect your food"
@@ -614,7 +614,7 @@ const BASE: Service[] = [
       }
     ],
     "image": "/images/services/washing-machine-repair-vizag.webp",
-    "waMessage": "Hi AC Service Vizag, I need washing machine repair in Vizag.",
+    "waMessage": "Hi RK Cool Tech Service, I need washing machine repair in Vizag.",
     "cardTitle": "Washing machines",
     "cardText": "Get laundry day moving again with careful, capable repairs.",
     "aboutHeading": "Doorstep washing machine repair you can rely on"
@@ -638,7 +638,7 @@ const BASE: Service[] = [
     "alt": "RO water purifier with filters – RO service in Vizag",
     "about": [
       "An RO water purifier only works as well as its filters. Over time sediment and carbon filters get choked and the RO membrane loses efficiency – especially where the incoming water is hard or has high dissolved solids. The purifier may still run, but water flow drops and taste changes.",
-      "AC Service Vizag checks pump pressure, filters, membrane, UV lamp, float valve and solenoid valve to keep your purifier working properly. We also install new purifiers on the wall with correct inlet and drain connections, and fix leaks that can damage kitchen cabinets."
+      "RK Cool Tech Service checks pump pressure, filters, membrane, UV lamp, float valve and solenoid valve to keep your purifier working properly. We also install new purifiers on the wall with correct inlet and drain connections, and fix leaks that can damage kitchen cabinets."
     ],
     "offers": [
       {
@@ -715,7 +715,7 @@ const BASE: Service[] = [
       }
     ],
     "image": "/images/services/ro-service-vizag.webp",
-    "waMessage": "Hi AC Service Vizag, I need RO water purifier service in Vizag.",
+    "waMessage": "Hi RK Cool Tech Service, I need RO water purifier service in Vizag.",
     "cardTitle": "RO water purifiers",
     "cardText": "Keep clean water flowing with dependable purifier care.",
     "aboutHeading": "Keep your drinking water safe and fresh"
@@ -816,7 +816,7 @@ const BASE: Service[] = [
       }
     ],
     "image": "/images/services/geyser-repair-vizag.webp",
-    "waMessage": "Hi AC Service Vizag, I need geyser repair in Vizag.",
+    "waMessage": "Hi RK Cool Tech Service, I need geyser repair in Vizag.",
     "cardTitle": "Geysers",
     "cardText": "Restore dependable hot water with a safe, timely repair.",
     "aboutHeading": "Safe, careful geyser repair"
@@ -918,7 +918,7 @@ const BASE: Service[] = [
       }
     ],
     "image": "/images/services/electrical-repair-vizag.webp",
-    "waMessage": "Hi AC Service Vizag, I need an electrician in Vizag.",
+    "waMessage": "Hi RK Cool Tech Service, I need an electrician in Vizag.",
     "cardTitle": "Electrical works",
     "cardText": "Thoughtful home electrical work, completed with care.",
     "aboutHeading": "Safe electrical work for homes and shops"
@@ -948,7 +948,7 @@ export const AC_PAGES = ["ac-service-vizag", "ac-installation-vizag", "ac-gas-fi
 export const HOME_FAQS: Faq[] = [
   {
     "q": "Where can I find AC service in Vizag?",
-    "a": "AC Service Vizag is based at RTC Complex, Dwaraka Nagar, Visakhapatnam and provides doorstep AC service, AC repair and AC installation across Vizag. Call or WhatsApp 9000626018."
+    "a": "RK Cool Tech Service is based at RTC Complex, Dwaraka Nagar, Visakhapatnam and provides doorstep AC service, AC repair and AC installation across Vizag. Call or WhatsApp 9000626018."
   },
   {
     "q": "How can I book AC repair in Visakhapatnam?",

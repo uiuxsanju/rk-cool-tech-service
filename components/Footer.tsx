@@ -11,8 +11,8 @@ export function Footer() {
     <footer className="site-footer">
       <div className="section-shell footer-main">
         <div className="footer-brand">
-          <Link href="/" aria-label="AC Service Vizag home">
-            <Image src="/images/logo.webp" alt="AC Service Vizag logo" width={700} height={189} sizes="240px" />
+          <Link href="/" aria-label="RK Cool Tech Service home">
+            <Image src="/images/logo.webp" alt="RK Cool Tech Service logo" width={700} height={189} sizes="240px" />
           </Link>
           <p>Professional AC repair, appliance repair, installation and electrical care for homes across Visakhapatnam (Vizag). Owner: {BUSINESS.owner}.</p>
           <span className="footer-tagline">ONE CALL FOR ALL ELECTRICAL REPAIRS.</span>
@@ -66,7 +66,7 @@ export function Footer() {
         ))}
       </nav>
       <div className="section-shell footer-bottom">
-        <span>© {new Date().getFullYear()} AC Service Vizag. All rights reserved.</span>
+        <span>© {new Date().getFullYear()} RK Cool Tech Service. All rights reserved.</span>
         <a href="#top">
           Back to top <ArrowRight aria-hidden="true" />
         </a>

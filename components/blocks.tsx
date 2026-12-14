@@ -113,7 +113,7 @@ export function ReasonsSection({ title }: { title?: ReactNode }) {
       <div className="section-shell">
         <CenterHeading
           id="why-h"
-          eyebrow="THE AC SERVICE VIZAG DIFFERENCE"
+          eyebrow="THE RK COOL TECH SERVICE DIFFERENCE"
           title={title ?? <>Care you can <em>feel good about.</em></>}
           intro="Professional service, with people and homes always in mind."
         />
@@ -281,7 +281,7 @@ export function AreaSection({ title, text }: { title: ReactNode; text: string })
             ))}
             <li>&amp; nearby areas</li>
           </ul>
-          <a className="text-link" href={waHref("Hi AC Service Vizag, do you provide service in my area in Vizag?")} target="_blank" rel="noopener noreferrer">
+          <a className="text-link" href={waHref("Hi RK Cool Tech Service, do you provide service in my area in Vizag?")} target="_blank" rel="noopener noreferrer">
             <MapPin aria-hidden="true" /> Check if we cover your area <ArrowRight aria-hidden="true" />
           </a>
         </div>
@@ -351,7 +351,7 @@ export function ContactSection({ title, text, message, defaultService }: { title
         <Reveal className="contact-details">
           <span className="contact-details__label">YOUR LOCAL SERVICE CONTACT</span>
           <strong>{BUSINESS.owner}</strong>
-          <span>AC SERVICE VIZAG.in · Visakhapatnam</span>
+          <span>RK COOL TECH SERVICE · Visakhapatnam</span>
           <a className="contact-details__phone" href={TEL_HREF}>
             <Phone aria-hidden="true" /> {BUSINESS.phoneDisplay}
           </a>

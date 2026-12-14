@@ -9,22 +9,22 @@ import { LogoStamp } from "@/components/LogoStamp";
 import { ContactSection, Eyebrow, JsonLd, ProcessSection, ReasonsSection } from "@/components/blocks";
 
 const PATH = "/about/";
-const TITLE = "About AC Service Vizag | AC Repair & Electrical Experts in Visakhapatnam";
-const DESC = "About AC Service Vizag – AC service, AC repair, installation and electrical repairs in Visakhapatnam, run by Pro. Ramprasad from RTC Complex, Dwaraka Nagar.";
+const TITLE = "About RK Cool Tech Service | AC Repair & Electricians in Vizag";
+const DESC = "About RK Cool Tech Service – AC service, AC repair, installation and electrical repairs in Visakhapatnam, run by Pro. Ramprasad from RTC Complex, Dwaraka Nagar.";
 
-export const metadata: Metadata = pageMeta(PATH, TITLE, DESC, ["About AC Service Vizag", "AC technician in Vizag", "AC service company Visakhapatnam"]);
+export const metadata: Metadata = pageMeta(PATH, TITLE, DESC, ["About RK Cool Tech Service", "AC technician in Vizag", "AC service company Visakhapatnam"]);
 
 export default function AboutPage() {
   return (
     <>
-      <JsonLd data={simplePageGraph(PATH, "About AC Service Vizag", DESC, "AboutPage")} />
+      <JsonLd data={simplePageGraph(PATH, "About RK Cool Tech Service", DESC, "AboutPage")} />
       <PageHero
         crumb="About us"
         eyebrow="ABOUT US · VISAKHAPATNAM"
-        title={<>About AC Service Vizag <em style={{ color: "var(--accent-text)", fontStyle: "normal" }}>– One Call for All Electrical Repairs</em></>}
-        lead="AC Service Vizag is a local AC and home electrical repair service in Visakhapatnam, run by Pro. Ramprasad from our main location at RTC Complex, Dwaraka Nagar."
+        title={<>About RK Cool Tech Service <em style={{ color: "var(--accent-text)", fontStyle: "normal" }}>– One Call for All Electrical Repairs</em></>}
+        lead="RK Cool Tech Service is a local AC and home electrical repair service in Visakhapatnam, run by Pro. Ramprasad from our main location at RTC Complex, Dwaraka Nagar."
         image="/images/services/ac-installation-vizag.webp"
-        alt="AC Service Vizag technician working on a split AC in a Visakhapatnam home"
+        alt="RK Cool Tech Service technician working on a split AC in a Visakhapatnam home"
       />
 
       <section className="about-section section-pad" aria-labelledby="ab-h">
@@ -33,7 +33,7 @@ export default function AboutPage() {
             <Eyebrow>WHO WE ARE</Eyebrow>
             <h2 id="ab-h" className="h-display">A local team for AC and home electrical care</h2>
             <p>
-              We started AC Service Vizag with a simple idea – one phone number Vizag families can call for their AC, their home
+              We started RK Cool Tech Service with a simple idea – one phone number Vizag families can call for their AC, their home
               appliances and their electrical problems. Our work covers AC service, AC repair, AC installation, gas filling, cleaning and
               maintenance, plus refrigerator, washing machine, RO purifier and geyser repair and home electrical work.
             </p>

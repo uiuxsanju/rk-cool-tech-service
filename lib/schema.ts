@@ -11,7 +11,7 @@ export function businessNode() {
     "@type": ["HVACBusiness", "Electrician"],
     "@id": BUSINESS_ID,
     name: BUSINESS.name,
-    alternateName: [BUSINESS.legalName, "acservicevizag.in", "AC Service in Vizag", "AC Repair Vizag"],
+    alternateName: ["AC Service Vizag", "acservicevizag.in", "AC Service in Vizag", "AC Repair Vizag"],
     keywords: HOME_KEYWORDS.join(", "),
     geo: { "@type": "GeoCoordinates", latitude: 17.7244, longitude: 83.3048 },
     slogan: BUSINESS.tagline,
@@ -62,7 +62,7 @@ export function homeGraph(faqs: Faq[]) {
     "@graph": [
       businessNode(),
       { "@type": "WebSite", "@id": `${home}#website`, url: home, name: BUSINESS.name, inLanguage: "en-IN", publisher: { "@id": BUSINESS_ID } },
-      { "@type": "WebPage", "@id": `${home}#webpage`, url: home, name: "AC Service Vizag | AC Repair & Installation in Visakhapatnam", isPartOf: { "@id": `${home}#website` }, about: { "@id": BUSINESS_ID }, inLanguage: "en-IN" },
+      { "@type": "WebPage", "@id": `${home}#webpage`, url: home, name: "RK Cool Tech Service | AC Repair & Service in Visakhapatnam", isPartOf: { "@id": `${home}#website` }, about: { "@id": BUSINESS_ID }, inLanguage: "en-IN" },
       faqNode(faqs, home),
     ],
   };

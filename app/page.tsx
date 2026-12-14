@@ -14,9 +14,9 @@ import {
   ReasonsSection, ServiceCard, SplitHeading, WhatsAppButton,
 } from "@/components/blocks";
 
-const TITLE = "AC Service Vizag | AC Repair & Installation in Visakhapatnam";
+const TITLE = "RK Cool Tech Service | AC Repair & Service in Visakhapatnam";
 const DESC =
-  "Looking for AC service in Vizag? Get professional AC repair, servicing, installation, maintenance and electrical repair services in Visakhapatnam. Contact AC Service Vizag today.";
+  "Looking for AC service in Vizag? Get professional AC repair, servicing, installation, maintenance and electrical repair services in Visakhapatnam. Contact RK Cool Tech Service today.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -70,7 +70,7 @@ export default function HomePage() {
               <Image
                 className="hero__photo"
                 src="/images/ac-service-vizag.webp"
-                alt="AC Service Vizag technician carefully repairing a split air conditioner in a Vizag home"
+                alt="RK Cool Tech Service technician carefully repairing a split air conditioner in a Vizag home"
                 width={1536}
                 height={1024}
                 priority
@@ -162,7 +162,7 @@ export default function HomePage() {
           <Reveal className="about-visual">
             <Image
               src="/images/ac-service-vizag.webp"
-              alt="A skilled AC Service Vizag technician providing careful home air conditioner service in Visakhapatnam"
+              alt="A skilled RK Cool Tech Service technician providing careful home air conditioner service in Visakhapatnam"
               width={1536}
               height={1024}
               sizes="(max-width:700px) 92vw, 560px"
@@ -180,7 +180,7 @@ export default function HomePage() {
               Good work is about more than fixing a fault. It’s about showing up, listening carefully, and leaving your home in better shape.
             </p>
             <p>
-              AC Service Vizag provides AC repair, appliance repair, maintenance and installation across Vizag. Owner {BUSINESS.owner} and his
+              RK Cool Tech Service provides AC repair, appliance repair, maintenance and installation across Vizag. Owner {BUSINESS.owner} and his
               team focus on quality workmanship, reliable service, fair charges and the comfort of every customer – from a split AC near NAD Junction
               to a washing machine in Gajuwaka.
             </p>
@@ -190,7 +190,7 @@ export default function HomePage() {
               </span>
               <span>
                 <strong>{BUSINESS.owner}</strong>
-                <small>Owner, AC Service Vizag</small>
+                <small>Owner, RK Cool Tech Service</small>
               </span>
               <Link href="#contact" aria-label={`Contact ${BUSINESS.owner}`}>
                 <ArrowRight aria-hidden="true" />

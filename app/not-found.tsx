@@ -5,7 +5,7 @@ import { servicePath } from "@/lib/site";
 import { CallButton, WhatsAppButton } from "@/components/blocks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Page Not Found | AC Service Vizag" },
+  title: { absolute: "Page Not Found | RK Cool Tech Service" },
   robots: { index: false, follow: true },
 };
 

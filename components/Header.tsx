@@ -71,8 +71,8 @@ export function Header() {
 
       <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
         <div className="site-header__inner">
-          <Link className="brand-lockup" href="/" aria-label="AC Service Vizag home" onClick={close}>
-            <Image src="/images/logo.webp" alt="AC Service Vizag – One Call for All Electrical Repairs" width={700} height={189} priority sizes="300px" />
+          <Link className="brand-lockup" href="/" aria-label="RK Cool Tech Service home" onClick={close}>
+            <Image src="/images/logo.webp" alt="RK Cool Tech Service – One Call for All Electrical Repairs" width={700} height={189} priority sizes="300px" />
           </Link>
 
           <nav className={`main-nav${open ? " main-nav--open" : ""}`} aria-label="Main navigation">
@@ -112,7 +112,7 @@ export function Header() {
               <Phone aria-hidden="true" className="ring-icon" />
               <span>Call now</span>
             </a>
-            <a className="btn header-whatsapp" href={waHref()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp AC Service Vizag">
+            <a className="btn header-whatsapp" href={waHref()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp RK Cool Tech Service">
               <WhatsAppIcon />
               <span>WhatsApp us</span>
             </a>

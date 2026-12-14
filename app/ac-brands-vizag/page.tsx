@@ -49,7 +49,7 @@ export default function BrandsPage() {
             id="br-h"
             eyebrow="AC SERVICE BY BRAND"
             title={<>Brand-wise AC service <em>in Vizag.</em></>}
-            intro="AC Service Vizag is an independent multi-brand service provider. We are not an authorised service centre of these brands; brand names and logos belong to their owners."
+            intro="RK Cool Tech Service is an independent multi-brand service provider. We are not an authorised service centre of these brands; brand names and logos belong to their owners."
           />
           <div className="brand-cards">
             {AC_BRANDS.map((b) => {
@@ -61,7 +61,7 @@ export default function BrandsPage() {
                   </div>
                   <h3>{b.name} AC Service in Vizag</h3>
                   <p>{b.text}</p>
-                  <a href={waHref(`Hi AC Service Vizag, I need ${b.name} AC service in Vizag.`)} target="_blank" rel="noopener noreferrer">
+                  <a href={waHref(`Hi RK Cool Tech Service, I need ${b.name} AC service in Vizag.`)} target="_blank" rel="noopener noreferrer">
                     <WhatsAppIcon /> Book {b.name} AC service
                   </a>
                 </article>

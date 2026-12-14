@@ -16,10 +16,10 @@ export const viewport: Viewport = { themeColor: "#2f6fb5", width: "device-width"
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "AC Service Vizag | AC Repair & Installation in Visakhapatnam", template: "%s" },
+  title: { default: "RK Cool Tech Service | AC Repair & Service in Visakhapatnam", template: "%s" },
   description:
-    "Looking for AC service in Vizag? Get professional AC repair, servicing, installation, maintenance and electrical repair services in Visakhapatnam. Contact AC Service Vizag today.",
-  applicationName: "AC Service Vizag",
+    "Looking for AC service in Vizag? Get professional AC repair, servicing, installation, maintenance and electrical repair services in Visakhapatnam. Contact RK Cool Tech Service today.",
+  applicationName: "RK Cool Tech Service",
   keywords: HOME_KEYWORDS,
   category: "Home services",
   formatDetection: { telephone: true },
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    siteName: "AC Service Vizag",
-    images: [{ url: "/images/ac-service-vizag.jpg", width: 1536, height: 1024, alt: "AC Service Vizag technician servicing an air conditioner in a Vizag home" }],
+    siteName: "RK Cool Tech Service",
+    images: [{ url: "/images/ac-service-vizag.jpg", width: 1536, height: 1024, alt: "RK Cool Tech Service technician servicing an air conditioner in a Vizag home" }],
   },
   twitter: { card: "summary_large_image", images: ["/images/ac-service-vizag.jpg"] },
   other: { "geo.region": "IN-AP", "geo.placename": "Visakhapatnam", "geo.position": "17.7244;83.3048", ICBM: "17.7244, 83.3048" },

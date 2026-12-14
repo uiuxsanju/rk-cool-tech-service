@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "AC Service Vizag",
-    short_name: "AC Service Vizag",
+    name: "RK Cool Tech Service",
+    short_name: "RK Cool Tech Service",
     description: "AC repair & home appliance service in Visakhapatnam (Vizag).",
     start_url: "/",
     display: "standalone",

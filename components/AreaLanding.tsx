@@ -30,7 +30,7 @@ export function areaMetadata(a: AreaPage): Metadata {
 
 export function AreaLanding({ a }: { a: AreaPage }) {
   const [main, accent] = a.h1.split(" – ");
-  const msg = `Hi AC Service Vizag, I need a service in ${a.name}, Vizag.`;
+  const msg = `Hi RK Cool Tech Service, I need a service in ${a.name}, Vizag.`;
   const others = AREA_PAGES.filter((x) => x.slug !== a.slug);
 
   return (
@@ -98,7 +98,7 @@ export function AreaLanding({ a }: { a: AreaPage }) {
       <section className="about-section section-pad" aria-labelledby="ab-h">
         <div className="section-shell prose-split">
           <div>
-            <Eyebrow>AC SERVICE VIZAG IN {a.name.toUpperCase()}</Eyebrow>
+            <Eyebrow>RK COOL TECH SERVICE IN {a.name.toUpperCase()}</Eyebrow>
             <h2 id="ab-h" className="h-display">Your local AC technician &amp; electrician in {a.name}</h2>
             {a.about.map((p) => <p key={p.slice(0, 30)}>{p}</p>)}
             <p className="area-label">Also covering near {a.name}</p>
@@ -122,7 +122,7 @@ export function AreaLanding({ a }: { a: AreaPage }) {
         </div>
       </section>
 
-      <ReasonsSection title={<>Why {a.name} homes choose <em>AC Service Vizag.</em></>} />
+      <ReasonsSection title={<>Why {a.name} homes choose <em>RK Cool Tech Service.</em></>} />
       <ProcessSection />
       <FaqSection faqs={a.faqs} title={<>AC service in {a.name} – <em>FAQs.</em></>} />
 

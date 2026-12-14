@@ -6,8 +6,8 @@ import { PageHero } from "@/components/PageHero";
 import { ContactSection, Eyebrow, JsonLd } from "@/components/blocks";
 
 const PATH = "/contact/";
-const TITLE = "Contact AC Service Vizag | Book AC Service & Repair in Visakhapatnam";
-const DESC = "Contact AC Service Vizag to book AC service, AC repair, installation or electrical repair in Visakhapatnam. Call or WhatsApp 9000626018 – RTC Complex, Dwaraka Nagar.";
+const TITLE = "Contact RK Cool Tech Service | Book AC Service in Vizag";
+const DESC = "Contact RK Cool Tech Service to book AC service, AC repair, installation or electrical repair in Visakhapatnam. Call or WhatsApp 9000626018 – RTC Complex, Dwaraka Nagar.";
 
 export const metadata: Metadata = pageMeta(PATH, TITLE, DESC, ["contact AC service Vizag", "book AC service Visakhapatnam", "AC repair phone number Vizag"]);
 
@@ -16,11 +16,11 @@ const MAP_EMBED = "https://maps.google.com/maps?q=RTC+Complex+Dwaraka+Nagar+Visa
 export default function ContactPage() {
   return (
     <>
-      <JsonLd data={simplePageGraph(PATH, "Contact AC Service Vizag", DESC, "ContactPage")} />
+      <JsonLd data={simplePageGraph(PATH, "Contact RK Cool Tech Service", DESC, "ContactPage")} />
       <PageHero
         crumb="Contact"
         eyebrow="CONTACT · VISAKHAPATNAM"
-        title={<>Contact AC Service Vizag <em style={{ color: "var(--accent-text)", fontStyle: "normal" }}>– Book a Doorstep Visit</em></>}
+        title={<>Contact RK Cool Tech Service <em style={{ color: "var(--accent-text)", fontStyle: "normal" }}>– Book a Doorstep Visit</em></>}
         lead="Call or WhatsApp with your appliance, the problem and your area in Vizag. We confirm a convenient time and explain charges before starting any work."
         image="/images/services/split-ac-service-vizag.webp"
         alt="Split AC – book AC service in Vizag"
@@ -41,7 +41,7 @@ export default function ContactPage() {
           </div>
           <div className="map-embed">
             <iframe
-              title="AC Service Vizag – RTC Complex, Dwaraka Nagar on Google Maps"
+              title="RK Cool Tech Service – RTC Complex, Dwaraka Nagar on Google Maps"
               src={MAP_EMBED}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
