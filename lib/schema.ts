@@ -25,8 +25,8 @@ export function businessNode() {
     image: absoluteUrl("/images/ac-service-vizag.jpg"),
     address: {
       "@type": "PostalAddress",
-      streetAddress: BUSINESS.street,
-      addressLocality: BUSINESS.city,
+      addressLocality: BUSINESS.area,
+      postalCode: BUSINESS.postalCode,
       addressRegion: BUSINESS.region,
       addressCountry: BUSINESS.country,
     },

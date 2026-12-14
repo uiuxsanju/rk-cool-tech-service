@@ -39,13 +39,28 @@ const commonFaqs = (name: string): Faq[] => [
 
 export const AREA_PAGES: AreaPage[] = [
   {
+    slug: "ac-service-gopalapatnam",
+    name: "Gopalapatnam",
+    label: "Gopalapatnam",
+    title: "AC Service in Gopalapatnam, Vizag | AC Repair & Electrician",
+    desc: "AC service, AC repair and electrician in Gopalapatnam, Vizag. Doorstep AC, fridge, washing machine, RO, geyser & electrical repairs. Call 9000626018.",
+    h1: "AC Service & Electrician in Gopalapatnam, Visakhapatnam",
+    lead: "We are based in Gopalapatnam, so homes around Kothapalem Main Road and nearby colonies get quick doorstep visits for AC repair, AC service and electrical work.",
+    about: [
+      "Gopalapatnam is a busy residential part of Visakhapatnam where ACs run through long summers. Regular AC servicing, correct gas level and safe wiring keep cooling steady and power bills in check.",
+      "From AC gas filling and cooling problems to MCB trips, switch board repairs and new wiring, RK Cool Tech Service handles it at your doorstep. We explain the fault and the charges before any work begins.",
+    ],
+    nearby: ["Kothapalem", "NAD Junction", "Vepagunta", "Pendurthi", "Gajuwaka"],
+    faqs: commonFaqs("Gopalapatnam"),
+  },
+  {
     slug: "ac-service-dwaraka-nagar",
     name: "Dwaraka Nagar",
     label: "RTC Complex, Dwaraka Nagar",
     title: "AC Service in Dwaraka Nagar, Vizag | AC Repair & Electrician",
-    desc: "AC service, AC repair and electrician in Dwaraka Nagar, Vizag – based at RTC Complex. Doorstep AC, fridge, washing machine, RO, geyser & electrical repairs. Call 9000626018.",
+    desc: "AC service, AC repair and electrician in Dwaraka Nagar, Vizag – near RTC Complex. Doorstep AC, fridge, washing machine, RO, geyser & electrical repairs. Call 9000626018.",
     h1: "AC Service & Electrician in Dwaraka Nagar – Near RTC Complex, Vizag",
-    lead: "Our main location is RTC Complex, Dwaraka Nagar – so homes, offices and shops around Dwaraka Nagar get the quickest doorstep visits for AC repair, AC service and electrical work.",
+    lead: "Homes, offices and shops in Dwaraka Nagar and around RTC Complex get doorstep visits for AC repair, AC service and electrical work.",
     about: [
       "Dwaraka Nagar is the heart of Visakhapatnam – busy offices, showrooms, apartments and family homes around RTC Complex. ACs here run long hours and electrical loads are high, so regular AC servicing and safe wiring matter.",
       "From AC gas filling and cooling problems to MCB trips, switch board repairs and new wiring, RK Cool Tech Service handles it at your doorstep. We explain the fault and the charges before any work begins.",

@@ -4,6 +4,7 @@ import type { Service, Faq, Feature, Step } from "./types";
 
 /** Main target locations – shown first and highlighted. */
 export const PRIMARY_AREAS: string[] = [
+  "Gopalapatnam",
   "RTC Complex, Dwaraka Nagar",
   "NAD Junction",
   "Gajuwaka",
@@ -302,7 +303,7 @@ const BASE: Service[] = [
       },
       {
         "q": "Which areas in Vizag do you cover for AC repair?",
-        "a": "Our main location is RTC Complex, Dwaraka Nagar. We mainly serve Dwaraka Nagar, NAD Junction, Gajuwaka, Pendurthi and Vepagunta, and also cover the rest of Visakhapatnam city and nearby localities. Call or WhatsApp to confirm a visit to your area."
+        "a": "We are based in Gopalapatnam, Visakhapatnam. We mainly serve Gopalapatnam, NAD Junction, Gajuwaka, Pendurthi, Vepagunta and Dwaraka Nagar, and also cover the rest of Visakhapatnam city and nearby localities. Call or WhatsApp to confirm a visit to your area."
       }
     ],
     "image": "/images/services/ac-repair-visakhapatnam.webp",
@@ -948,7 +949,7 @@ export const AC_PAGES = ["ac-service-vizag", "ac-installation-vizag", "ac-gas-fi
 export const HOME_FAQS: Faq[] = [
   {
     "q": "Where can I find AC service in Vizag?",
-    "a": "RK Cool Tech Service is based at RTC Complex, Dwaraka Nagar, Visakhapatnam and provides doorstep AC service, AC repair and AC installation across Vizag. Call or WhatsApp 9000626018."
+    "a": "RK Cool Tech Service is based in Gopalapatnam, Visakhapatnam and provides doorstep AC service, AC repair and AC installation across Vizag. Call or WhatsApp 9000626018."
   },
   {
     "q": "How can I book AC repair in Visakhapatnam?",
@@ -976,7 +977,7 @@ export const HOME_FAQS: Faq[] = [
   },
   {
     "q": "Which areas in Vizag do you cover?",
-    "a": "Our main location is RTC Complex, Dwaraka Nagar. We mainly serve Dwaraka Nagar, NAD Junction, Gajuwaka, Pendurthi and Vepagunta, and also cover the rest of Vizag city and nearby localities. Call or WhatsApp to confirm your area."
+    "a": "We are based in Gopalapatnam, Visakhapatnam. We mainly serve Gopalapatnam, NAD Junction, Gajuwaka, Pendurthi, Vepagunta and Dwaraka Nagar, and also cover the rest of Vizag city and nearby localities. Call or WhatsApp to confirm your area."
   },
   {
     "q": "Do you also do electrical repairs?",

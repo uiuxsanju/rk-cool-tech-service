@@ -19,7 +19,7 @@ const NOTES: Record<string, string> = {
   Seethammadhara: "Established residential locality – regular AC servicing, fridge and washing machine repairs.",
   Rushikonda: "Coastal homes where salt air affects outdoor AC units – cleaning and maintenance help most.",
   "PM Palem": "Residential colonies near the stadium area – AC repair, AC service and geyser repairs.",
-  Akkayyapalem: "Close to our Dwaraka Nagar base – quick visits for AC, appliance and electrical repairs.",
+  Akkayyapalem: "Quick visits for AC, appliance and electrical repairs.",
   Kancharapalem: "AC repair, AC gas filling and home electrical work for houses and shops.",
   Marripalem: "AC service and repair, RO purifier service and electrical repairs.",
   Gopalapatnam: "Homes near NAD and Simhachalam – AC service, installation and appliance repair.",
@@ -39,7 +39,7 @@ export default function ServiceAreasPage() {
         crumb="Service areas"
         eyebrow="SERVICE AREAS · VISAKHAPATNAM"
         title={<>AC Service Areas in Vizag <em style={{ color: "var(--accent-text)", fontStyle: "normal" }}>– Doorstep Visits Across the City</em></>}
-        lead="Our main location is RTC Complex, Dwaraka Nagar. From there we cover the main areas below and most localities of Visakhapatnam city."
+        lead="We are based in Gopalapatnam, Visakhapatnam. From there we cover the main areas below and most localities of Visakhapatnam city."
         image="/images/services/ac-maintenance-vizag.webp"
         alt="AC technician visiting a home in Visakhapatnam"
       />
@@ -77,7 +77,7 @@ export default function ServiceAreasPage() {
             <a className="text-link" href={waHref("Hi RK Cool Tech Service, do you provide service in my area in Vizag?")} target="_blank" rel="noopener noreferrer">
               Check if we cover your area <ArrowRight aria-hidden="true" />
             </a>{" "}
-            · <a className="text-link" href={MAPS_HREF} target="_blank" rel="noopener noreferrer">RTC Complex on Google Maps</a>
+            · <a className="text-link" href={MAPS_HREF} target="_blank" rel="noopener noreferrer">Gopalapatnam on Google Maps</a>
           </p>
         </div>
       </section>

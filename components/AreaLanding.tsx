@@ -108,8 +108,8 @@ export function AreaLanding({ a }: { a: AreaPage }) {
             <a className="main-loc" href={MAPS_HREF} target="_blank" rel="noopener noreferrer" style={{ marginTop: 22 }}>
               <span className="main-loc__icon"><MapPin aria-hidden="true" /></span>
               <span>
-                <small>Main location</small>
-                <strong>RTC Complex, Dwaraka Nagar</strong>
+                <small>Based in</small>
+                <strong>Gopalapatnam, Visakhapatnam</strong>
                 <em>Visakhapatnam, Andhra Pradesh · Open in Google Maps</em>
               </span>
               <ArrowRight aria-hidden="true" />

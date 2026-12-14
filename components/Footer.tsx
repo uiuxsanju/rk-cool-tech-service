@@ -52,7 +52,7 @@ export function Footer() {
           <a href={MAPS_HREF} target="_blank" rel="noopener noreferrer" className="inline-flex items-start gap-2">
             <MapPin className="mt-1 size-3.5 shrink-0" aria-hidden="true" />
             <span>
-              RTC Complex, Dwaraka Nagar,
+              Gopalapatnam,
               <br />
               Visakhapatnam, Andhra Pradesh
             </span>

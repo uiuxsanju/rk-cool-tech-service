@@ -60,8 +60,8 @@ export function Header() {
         <span className="announcement__dot" aria-hidden="true" />
         <a className="announcement__loc" href={MAPS_HREF} target="_blank" rel="noopener noreferrer">
           <MapPin aria-hidden="true" />
-          <span className="announcement__long">RTC Complex, Dwaraka Nagar, Visakhapatnam</span>
-          <span className="announcement__short">RTC Complex, Dwaraka Nagar</span>
+          <span className="announcement__long">Gopalapatnam, Visakhapatnam</span>
+          <span className="announcement__short">Gopalapatnam, Vizag</span>
         </a>
         <a href={TEL_HREF}>
           <Phone aria-hidden="true" />

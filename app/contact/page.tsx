@@ -7,11 +7,11 @@ import { ContactSection, Eyebrow, JsonLd } from "@/components/blocks";
 
 const PATH = "/contact/";
 const TITLE = "Contact RK Cool Tech Service | Book AC Service in Vizag";
-const DESC = "Contact RK Cool Tech Service to book AC service, AC repair, installation or electrical repair in Visakhapatnam. Call or WhatsApp 9000626018 – RTC Complex, Dwaraka Nagar.";
+const DESC = "Contact RK Cool Tech Service to book AC service, AC repair, installation or electrical repair in Visakhapatnam. Call or WhatsApp 9000626018 – Gopalapatnam, Visakhapatnam.";
 
 export const metadata: Metadata = pageMeta(PATH, TITLE, DESC, ["contact AC service Vizag", "book AC service Visakhapatnam", "AC repair phone number Vizag"]);
 
-const MAP_EMBED = "https://maps.google.com/maps?q=RTC+Complex+Dwaraka+Nagar+Visakhapatnam&z=15&output=embed";
+const MAP_EMBED = "https://maps.google.com/maps?q=Gopalapatnam+Visakhapatnam&z=14&output=embed";
 
 export default function ContactPage() {
   return (
@@ -35,13 +35,13 @@ export default function ContactPage() {
               <li><Phone aria-hidden="true" /><span><small>Phone</small><a href={TEL_HREF}>{BUSINESS.phoneDisplay}</a></span></li>
               <li><MessageCircle aria-hidden="true" /><span><small>WhatsApp</small><a href={waHref()} target="_blank" rel="noopener noreferrer">{BUSINESS.phoneDisplay}</a></span></li>
               <li><Mail aria-hidden="true" /><span><small>Email</small><a href={MAIL_HREF}>{BUSINESS.email}</a></span></li>
-              <li><MapPin aria-hidden="true" /><span><small>Main location</small><a href={MAPS_HREF} target="_blank" rel="noopener noreferrer">RTC Complex, Dwaraka Nagar, Visakhapatnam, Andhra Pradesh</a></span></li>
+              <li><MapPin aria-hidden="true" /><span><small>Based in</small><a href={MAPS_HREF} target="_blank" rel="noopener noreferrer">Gopalapatnam, Visakhapatnam, Andhra Pradesh</a></span></li>
             </ul>
             <p>Owner: <strong>{BUSINESS.owner}</strong></p>
           </div>
           <div className="map-embed">
             <iframe
-              title="RK Cool Tech Service – RTC Complex, Dwaraka Nagar on Google Maps"
+              title="RK Cool Tech Service – Gopalapatnam, Visakhapatnam on Google Maps"
               src={MAP_EMBED}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

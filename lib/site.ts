@@ -10,16 +10,17 @@ export const BUSINESS = {
   tel: "+919000626018",
   wa: "919000626018",
   email: "acservicevizag.in@gmail.com",
-  street: "RTC Complex, Dwaraka Nagar",
-  area: "Dwaraka Nagar",
+  street: "Gopalapatnam",
+  area: "Gopalapatnam",
+  postalCode: "530027",
   city: "Visakhapatnam",
   region: "Andhra Pradesh",
   country: "IN",
   tagline: "One Call for All Electrical Repairs.",
 } as const;
 
-/** Main location – Google Maps search link for RTC Complex, Dwaraka Nagar. */
-export const MAPS_HREF = "https://www.google.com/maps/search/?api=1&query=RTC+Complex+Dwaraka+Nagar+Visakhapatnam";
+/** Home-based service-area business: only the locality is public, no street address. */
+export const MAPS_HREF = "https://www.google.com/maps/search/?api=1&query=Gopalapatnam+Visakhapatnam";
 
 export const MAIL_HREF = "mailto:acservicevizag.in@gmail.com";
 export const TEL_HREF = `tel:${BUSINESS.tel}`;

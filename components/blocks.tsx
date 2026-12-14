@@ -251,8 +251,8 @@ export function AreaSection({ title, text }: { title: ReactNode; text: string })
           <a className="main-loc" href={MAPS_HREF} target="_blank" rel="noopener noreferrer">
             <span className="main-loc__icon"><MapPin aria-hidden="true" /></span>
             <span>
-              <small>Main location</small>
-              <strong>RTC Complex, Dwaraka Nagar</strong>
+              <small>Based in</small>
+              <strong>Gopalapatnam, Visakhapatnam</strong>
               <em>Visakhapatnam, Andhra Pradesh · Open in Google Maps</em>
             </span>
             <ArrowRight aria-hidden="true" />
@@ -294,7 +294,7 @@ export function AreaSection({ title, text }: { title: ReactNode; text: string })
           <span className="area-map__pin">
             <MapPin />
           </span>
-          <span className="area-map__label">RTC COMPLEX · DWARAKA NAGAR</span>
+          <span className="area-map__label">GOPALAPATNAM · VISAKHAPATNAM</span>
           <span className="area-map__compass">
             N <ArrowRight />
           </span>
@@ -356,7 +356,7 @@ export function ContactSection({ title, text, message, defaultService }: { title
             <Phone aria-hidden="true" /> {BUSINESS.phoneDisplay}
           </a>
           <a className="contact-details__addr" href={MAPS_HREF} target="_blank" rel="noopener noreferrer">
-            <MapPin aria-hidden="true" /> RTC Complex, Dwaraka Nagar, Visakhapatnam
+            <MapPin aria-hidden="true" /> Gopalapatnam, Visakhapatnam
           </a>
           <a className="contact-details__addr contact-details__mail" href={MAIL_HREF}>
             <Mail aria-hidden="true" /> {BUSINESS.email}

@@ -48,7 +48,7 @@ export default function HomePage() {
             </h1>
             <p className="hero__description">
               Doorstep AC service, AC repair, installation and gas filling – plus a trusted electrician for home electrical repairs, and refrigerator, washing machine, RO and geyser service.
-              Based at RTC Complex, Dwaraka Nagar – serving NAD, Gajuwaka, Pendurthi, Vepagunta and all of Visakhapatnam.
+              Based in Gopalapatnam – serving NAD, Gajuwaka, Pendurthi, Vepagunta and all of Visakhapatnam.
             </p>
             <div className="hero__actions">
               <CallButton label={`Call ${BUSINESS.phoneShort}`} />
@@ -87,7 +87,7 @@ export default function HomePage() {
             <div className="hero__badge hero__badge--bottom">
               <span className="hero__badge-icon hero__badge-icon--red"><MapPin aria-hidden="true" /></span>
               <span>
-                <strong>RTC Complex, Dwaraka Nagar</strong>
+                <strong>Gopalapatnam, Visakhapatnam</strong>
                 <small>Serving NAD · Gajuwaka · Pendurthi · Vepagunta</small>
               </span>
             </div>
@@ -205,7 +205,7 @@ export default function HomePage() {
       <ProcessSection />
       <AreaSection
         title={<>Vizag is home.<br /><em>We’re here for it.</em></>}
-        text="Serving Visakhapatnam and surrounding areas with dependable AC repair, home appliance repair, installation and care – from our main location at RTC Complex, Dwaraka Nagar to NAD Junction, Gajuwaka, Pendurthi and Vepagunta."
+        text="Serving Visakhapatnam and surrounding areas with dependable AC repair, home appliance repair, installation and care – from Gopalapatnam to NAD Junction, Gajuwaka, Pendurthi and Vepagunta."
       />
       <FaqSection faqs={HOME_FAQS} title={<>Questions, <em>answered.</em></>} />
       <ContactSection />

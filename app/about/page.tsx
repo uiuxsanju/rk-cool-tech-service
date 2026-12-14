@@ -10,7 +10,7 @@ import { ContactSection, Eyebrow, JsonLd, ProcessSection, ReasonsSection } from 
 
 const PATH = "/about/";
 const TITLE = "About RK Cool Tech Service | AC Repair & Electricians in Vizag";
-const DESC = "About RK Cool Tech Service – AC service, AC repair, installation and electrical repairs in Visakhapatnam, run by Pro. Ramprasad from RTC Complex, Dwaraka Nagar.";
+const DESC = "About RK Cool Tech Service – AC service, AC repair, installation and electrical repairs in Visakhapatnam, run by Pro. Ramprasad from Gopalapatnam.";
 
 export const metadata: Metadata = pageMeta(PATH, TITLE, DESC, ["About RK Cool Tech Service", "AC technician in Vizag", "AC service company Visakhapatnam"]);
 
@@ -22,7 +22,7 @@ export default function AboutPage() {
         crumb="About us"
         eyebrow="ABOUT US · VISAKHAPATNAM"
         title={<>About RK Cool Tech Service <em style={{ color: "var(--accent-text)", fontStyle: "normal" }}>– One Call for All Electrical Repairs</em></>}
-        lead="RK Cool Tech Service is a local AC and home electrical repair service in Visakhapatnam, run by Pro. Ramprasad from our main location at RTC Complex, Dwaraka Nagar."
+        lead="RK Cool Tech Service is a local AC and home electrical repair service in Visakhapatnam, run by Pro. Ramprasad from Gopalapatnam, Visakhapatnam."
         image="/images/services/ac-installation-vizag.webp"
         alt="RK Cool Tech Service technician working on a split AC in a Visakhapatnam home"
       />
@@ -42,7 +42,7 @@ export default function AboutPage() {
               start the work. After the repair we test the appliance in front of you.
             </p>
             <p>
-              Owner: <strong>{BUSINESS.owner}</strong> · Main location: <strong>RTC Complex, Dwaraka Nagar, Visakhapatnam</strong> · Phone:{" "}
+              Owner: <strong>{BUSINESS.owner}</strong> · Based in: <strong>Gopalapatnam, Visakhapatnam</strong> · Phone:{" "}
               <a href={`tel:${BUSINESS.tel}`}>{BUSINESS.phoneDisplay}</a>
             </p>
           </div>

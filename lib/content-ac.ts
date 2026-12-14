@@ -2,7 +2,7 @@ import type { Service } from "./types";
 
 const AREA_FAQ = (what: string) => ({
   q: `Which areas in Vizag do you cover for ${what}?`,
-  a: "Our main location is RTC Complex, Dwaraka Nagar. We mainly serve Dwaraka Nagar, NAD Junction, Gajuwaka, Pendurthi and Vepagunta, and also cover the rest of Visakhapatnam city and nearby localities. Call or WhatsApp 9000626018 to confirm your area.",
+  a: "We are based in Gopalapatnam, Visakhapatnam. We mainly serve Gopalapatnam, NAD Junction, Gajuwaka, Pendurthi, Vepagunta and Dwaraka Nagar, and also cover the rest of Visakhapatnam city and nearby localities. Call or WhatsApp 9000626018 to confirm your area.",
 });
 
 /** Additional AC-specific service pages (AC service, gas filling, cleaning, maintenance, AMC). */
