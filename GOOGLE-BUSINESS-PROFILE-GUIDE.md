@@ -7,7 +7,7 @@ Use these details so Google sees the **same business information** on the websit
 |---|---|
 | Business name | AC Service Vizag *(use the real name only – don't add keywords like "AC Repair Vizag", Google can suspend the listing for that)* |
 | Phone | +91 90006 26018 |
-| Website | https://acservicevizag.in/ *(change it if the domain is different)* |
+| Website | https://rkcooltechservices.in/ *(change it if the domain is different)* |
 | Business type | Service-area business (you visit customers). **Hide the street address** if customers don't come to a shop. |
 | Service areas | Visakhapatnam, plus the localities you actually cover (MVP Colony, Madhurawada, Gajuwaka, Seethammadhara, Dwaraka Nagar, PM Palem, Pendurthi …). Google allows up to 20. |
 | Hours | Add your **real** working hours. They aren't on the website; add them there too once confirmed. |
@@ -31,7 +31,7 @@ Use the same names as the website pages and link each to its page:
 - Electrical Services → /electrical-services-vizag/
 
 Tip: to see Google traffic in analytics, use this as the website link in GBP:
-`https://acservicevizag.in/?utm_source=google&utm_medium=organic&utm_campaign=gbp`
+`https://rkcooltechservices.in/?utm_source=google&utm_medium=organic&utm_campaign=gbp`
 
 ## 5. Photos
 - Upload **real** photos: logo, cover image, the technician at work, before/after AC coil cleaning, installations done, the service vehicle.
@@ -49,7 +49,7 @@ Tip: to see Google traffic in analytics, use this as the website link in GBP:
 
 ## 7. After the website is live
 1. Google Search Console → add property → verify. Paste the code into `NEXT_PUBLIC_GSC_VERIFICATION` in Vercel → Settings → Environment Variables and redeploy, or upload Google's HTML file to the root folder.
-2. Submit `https://acservicevizag.in/sitemap.xml` in Search Console.
+2. Submit `https://rkcooltechservices.in/sitemap.xml` in Search Console.
 3. Use URL Inspection → "Request indexing" for the homepage and all 7 service pages.
 4. Test structured data: https://search.google.com/test/rich-results
 5. Use the same name and phone on JustDial, Sulekha, Facebook and Instagram (NAP consistency).

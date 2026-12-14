@@ -5,7 +5,7 @@ export const HOME_KEYWORDS = [
   "Best AC Service in Vizag", "AC Repair Near Me", "AC Servicing Near Me", "Split AC Service Vizag", "Window AC Service Vizag",
   "AC Home Service Vizag", "AC Cleaning Service Vizag", "AC Gas Leakage Repair Vizag", "AC Compressor Repair Vizag",
   "AC AMC Service Vizag", "AC Technician Near Me", "Home Electrical Services Vizag", "electrician in Vizag",
-  "fridge repair Vizag", "washing machine repair Vizag", "RO service Vizag", "geyser repair Vizag", "acservicevizag",
+  "fridge repair Vizag", "washing machine repair Vizag", "RO service Vizag", "geyser repair Vizag", "RK Cool Tech Service", "RK Cool Tech Services Vizag", "RK Cool Tech AC Service", "acservicevizag",
 ];
 
 export const SERVICE_KEYWORDS: Record<string, string[]> = {

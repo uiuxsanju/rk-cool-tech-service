@@ -11,7 +11,7 @@ export function businessNode() {
     "@type": ["HVACBusiness", "Electrician"],
     "@id": BUSINESS_ID,
     name: BUSINESS.name,
-    alternateName: ["AC Service Vizag", "acservicevizag.in", "AC Service in Vizag", "AC Repair Vizag"],
+    alternateName: ["RK Cool Tech Services", "RK Cool Tech", "AC Service Vizag", "rkcooltechservices.in", "acservicevizag.in", "AC Service in Vizag", "AC Repair Vizag"],
     keywords: HOME_KEYWORDS.join(", "),
     geo: { "@type": "GeoCoordinates", latitude: 17.7244, longitude: 83.3048 },
     slogan: BUSINESS.tagline,

@@ -1,6 +1,6 @@
 # AC Service Vizag – SEO Implementation Report
 
-Domain: https://acservicevizag.in · Stack: Next.js 16 (App Router) · Date: 17 Nov 2026
+Domain: https://rkcooltechservices.in · Stack: Next.js 16 (App Router) · Date: 17 Nov 2026
 
 > No ranking or indexing is claimed. All checks below were run on a local production build (`next build && next start`).
 > Rankings depend on Google, competition, Google Business Profile and reviews, and take time.
@@ -37,7 +37,7 @@ Verified locally: 22/22 URLs return HTTP 200, 0 duplicate titles, 0 duplicate de
 ## 3. Technical SEO
 - Next.js Metadata API on every route; `metadataBase` = SITE_URL.
 - `app/sitemap.ts` generates all 22 canonical URLs. `app/robots.ts` allows all and points to the sitemap.
-- `trailingSlash: true` for consistent URLs. A 301 redirect sends `www.acservicevizag.in` to `https://acservicevizag.in` (in `next.config.ts`).
+- `trailingSlash: true` for consistent URLs. A 301 redirect sends `www.rkcooltechservices.in` to `https://rkcooltechservices.in` (in `next.config.ts`).
 - Custom 404 page (noindex, follow) with links to the services.
 - Breadcrumb navigation plus BreadcrumbList schema on all inner pages.
 - Internal linking:
@@ -99,12 +99,12 @@ The site already uses self-hosted fonts, server rendering, static generation for
 - **The AMC page needs the owner's confirmation.** It describes AMC terms as "agreed before the AMC starts". Confirm with the owner that AMC is offered, or remove `ac-amc-service-vizag` from `SERVICES` in `lib/content.ts`.
 
 ## 8. After deployment – Google Search Console checklist
-1. Add the domain property `acservicevizag.in` (DNS TXT), or set `NEXT_PUBLIC_GSC_VERIFICATION` in Vercel.
-2. Submit `https://acservicevizag.in/sitemap.xml`.
+1. Add the domain property `rkcooltechservices.in` (DNS TXT), or set `NEXT_PUBLIC_GSC_VERIFICATION` in Vercel.
+2. Submit `https://rkcooltechservices.in/sitemap.xml`.
 3. Use URL Inspection to request indexing for `/`, `/ac-service-vizag/`, `/ac-repair-service-vizag/` and `/electrical-services-vizag/`.
 4. Watch Pages (indexing), Core Web Vitals and Enhancements (FAQ, Breadcrumbs).
 5. Validate schema at https://search.google.com/test/rich-results.
-6. In Vercel, set `acservicevizag.in` as the primary domain and `www` to redirect to it.
+6. In Vercel, set `rkcooltechservices.in` as the primary domain and `www` to redirect to it.
 
 ## 9. Local SEO actions (off-site)
 - **Google Business Profile:**

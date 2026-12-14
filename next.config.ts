@@ -6,13 +6,20 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
-  // Canonical domain: send www traffic to https://acservicevizag.in
+  // Canonical domain: https://rkcooltechservices.in
+  // www and the old acservicevizag.in domain both 301 to the canonical domain, path preserved.
   async redirects() {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "www.acservicevizag.in" }],
-        destination: "https://acservicevizag.in/:path*",
+        has: [{ type: "host", value: "www.rkcooltechservices.in" }],
+        destination: "https://rkcooltechservices.in/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "(www\\.)?acservicevizag\\.in" }],
+        destination: "https://rkcooltechservices.in/:path*",
         permanent: true,
       },
     ];
